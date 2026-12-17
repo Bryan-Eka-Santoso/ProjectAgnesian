@@ -22,7 +22,7 @@ Prasyarat: [Git](https://git-scm.com/download/win), [Node.js](https://nodejs.org
    cd backend
    npm install
    ```
-3. **Siapkan file environment.** Salin `.env.example` menjadi `.env`, lalu isi nilainya (minimal `DATABASE_URL` sesuai user, password, dan nama database MySQL Anda, serta `SEED_ADMIN_PASSWORD` dan `SEED_DEMO_PASSWORD` minimal 8 karakter):
+3. **Siapkan file environment.** Salin `.env.example` menjadi `.env`, lalu isi nilainya (minimal `DATABASE_URL` sesuai user, password, host/IP, dan nama database MySQL Anda, serta `JWT_ACCESS_SECRET`):
    ```powershell
    Copy-Item .env.example .env
    ```
@@ -32,7 +32,7 @@ Prasyarat: [Git](https://git-scm.com/download/win), [Node.js](https://nodejs.org
    npx prisma migrate dev
    npx prisma db seed
    ```
-   Seeder membuat akun admin (`SEED_ADMIN_EMAIL`), tahun ajaran 2026/2027 semester ganjil aktif, dan data demo: akun `guru1`–`guru5`, `siswa1`–`siswa6`, `wali1`–`wali5` `@santaagnes.test` dengan password `SEED_DEMO_PASSWORD`. Seeder aman dijalankan berulang.
+   Seeder menghapus data lama lalu mengisi data dummy 1 semester penuh (tahun ajaran `2026/2027` semester ganjil aktif): akun admin `admin@stag.id` & `admin2@stag.id` (password `Admin123`), serta `guru1`–`guru24`, `siswa1`–`siswa150` (25 siswa/kelas), dan `wali1`–`wali135` `@stag.id` (password `User1234`). Lihat alur lengkap & panduan akun di [backend/prisma/SEED_README.md](backend/prisma/SEED_README.md).
 5. **Jalankan backend:**
    ```powershell
    npm run dev

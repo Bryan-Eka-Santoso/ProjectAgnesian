@@ -98,8 +98,7 @@ Notifikasi perubahan jadwal yang diterima memicu refresh cache jadwal. Kalender 
 | `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | Upload file |
 | `FIREBASE_SERVICE_ACCOUNT_PATH` | Kredensial Firebase Admin SDK |
 | `TZ_DISPLAY` | `Asia/Jakarta`, untuk perhitungan tanggal lokal |
-| `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD` | Akun admin pertama yang dibuat `prisma/seed.js` |
-| `SEED_DEMO_PASSWORD`, `SEED_DEMO_DATA` | Password akun demo; `SEED_DEMO_DATA=false` di server produksi |
+| `SEED_DEMO_DATA` | `SEED_DEMO_DATA=false` di server produksi agar data dummy tidak dibuat (akun & password seed seragam di `prisma/seed.js`) |
 
 ## 7. Lingkungan
 
