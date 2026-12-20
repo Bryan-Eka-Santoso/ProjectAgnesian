@@ -1,7 +1,30 @@
+# Dependencies & build
 node_modules/
-.env
 build/
 .gradle/
-local.properties
-.idea/
 *.apk
+*.aab
+coverage/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+local.properties
+
+# Local uploads fallback
+backend/uploads/
+
+# Test / debug artifacts
+window.xml
+test-evidence/
+*.log
+npm-debug.log*
+
+# IDE & OS
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
